@@ -4,9 +4,8 @@ body {
   align-items: center;
 }
 
-h1 {
-  display: flex;
-  align-self: flex-start;
+button {
+  margin: 10px;
 }
 
 .container {
