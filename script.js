@@ -12,3 +12,11 @@ for (let i = 0; i < (boxNumbers**2); i++) {
   container.appendChild(grid); 
 }
 
+const box = document.querySelectorAll(".box");
+
+box.forEach((item) => {
+  item.addEventListener("mouseenter", () => {
+    item.style.backgroundColor = "black";
+    console.log("Hi bro");
+  });
+});
