@@ -28,6 +28,7 @@ button {
   align-items: center;
   border: solid rgb(195, 195, 195) 1px;
   margin: 0px;
+  background-color: white;
 }
 
 .draw-container {
@@ -40,4 +41,5 @@ button {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  align-items: center;
 }
