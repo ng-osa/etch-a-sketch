@@ -15,16 +15,23 @@
     <div class="buttons">
       <label for="colorPicker">Pick color:
         <input type="color" id="colorPicker"></label>
-      <button id="edit">Edit grid</button>
       <button id="solid">Solid</button>
       <button id="rainbow">Rainbow</button>
       <button id="gray">Gray scale</button>
       <button id="eraser">Eraser</button>
-      <button id="draw">Click and hold</button>
       <button id="clear">Clear</button>
 
-      <p>Mode: <span id="mode">Solid</span></p>
-      <p>Grid size: <span id="gridSize">16 x 16</span></p>
+      <div class="sec1">
+        <div class="style">Drawing style:</div>
+        <button id="draw">Click and hold</button>
+      </div>
+
+      <div class="sec2">
+        <p class="modeDisplay">Mode: <span id="mode">Solid</span></p>
+      </div>
+
+      <button id="edit">Edit grid</button>
+      <p class="gridDisplay">Grid size: <span id="gridSize">16 x 16</span></p>
     </div>  
 
     <div class="container"></div>

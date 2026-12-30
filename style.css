@@ -1,28 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+15&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
 body {
+  font-family: "Jersey 15", sans-serif;
   display: flex;
   flex-direction: column;
   align-items: center;
   min-height: 98vh;
   justify-content: space-between;
-  background-color: rgb(217, 217, 217);
+  background-color: rgb(24, 36, 50);
   margin: 0px;
+
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+
+  background-size: 30px 30px;
+}
+
+h1 {
+  font-size: 65px;
+  color: rgb(200, 200, 200);
+  font-family: "Lobster Two", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 20px;
+}
+
+label {
+  font-size: 20px;
+  color: rgb(200, 200, 200);
+}
+
+p {
+  font-size: 20px;
 }
 
 button {
+  font-family: "Jersey 15", sans-serif;
+  font-size: 20px;
   box-sizing: content-box;
   margin: 10px;
-  width: 85px;
+  width: 100px;
   height: 18px;
+  border-radius: 8px;
+  background-color: rgb(164, 164, 164);
 }
 
 .container {
   box-sizing: content-box;
+  background-color: white;
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 0px;
   flex-wrap: wrap;
-  border: solid gray 10px;
+  border: solid rgb(216, 42, 44) 20px;
+  border-radius: 10px;
 }
 
 .box {
@@ -46,14 +80,77 @@ button {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  background-color: rgb(46, 59, 96);
+  padding: 16px;
+  align-self: center;
+  border: solid rgb(59, 72, 87) 2px;
+  border-radius: 10px;
 }
 
 .footer {
   padding: 16px;
+  color: rgb(200, 200, 200);
 }
 
 label {
   display: flex;
   align-items: center;
   gap: 5px;
+}
+
+#mode {
+  font-size: 20px;
+  background-color: rgb(164, 164, 164);
+  color: black;
+  border-radius: 10px;
+  padding: 5px 10px;
+}
+
+.modeDisplay {
+  color: rgb(200, 200, 200);
+}
+
+#draw {
+  background-color: rgb(92, 92, 180);
+  margin-top: 0px;
+}
+
+.gridDisplay {
+  margin-bottom: 0px;
+  margin-top: 5px;
+  color: rgb(200, 200, 200);
+}
+
+#rainbow {
+  background: linear-gradient(
+    to right, 
+    red, orange, yellow, green, blue, indigo, violet);
+}
+
+.style {
+  font-size: 20px;
+  color: rgb(200, 200, 200);
+  margin-top: 10px;
+}
+
+.sec1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border-top: solid rgb(90, 105, 121) 1px;
+  border-bottom: solid rgb(90, 105, 121) 1px;
+  width: 150px;
+}
+
+.sec2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: solid rgb(90, 105, 121) 1px;
+  width: 150px;
+}
+
+a {
+  color: rgb(164, 164, 164);
 }

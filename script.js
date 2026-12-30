@@ -3,7 +3,7 @@ let padSize = 600;
 const container = document.querySelector(".container");
 container.setAttribute("style", `width: ${padSize}px; height: ${padSize}px`);
 
-const gridBtn = document.querySelector("button");
+const gridBtn = document.querySelector("#edit");
 
 const mode = document.querySelector("#mode");
 
@@ -184,8 +184,10 @@ drawBtn.addEventListener("click", () => {
   if (drawBtn.textContent === "Click and hold") {
     drawMode = "hover";
     drawBtn.textContent = "Hover";
+    drawBtn.style.backgroundColor = "rgb(37, 102, 102)";
   } else if (drawBtn.textContent === "Hover") {
     drawMode = "clickAndHold";
     drawBtn.textContent = "Click and hold";
+    drawBtn.style.backgroundColor = "rgb(92, 92, 180)";
   }  
 });
