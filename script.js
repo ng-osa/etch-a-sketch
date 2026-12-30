@@ -4,6 +4,8 @@ container.setAttribute("style", `width: ${padSize}px; height: ${padSize}px`);
 
 const gridBtn = document.querySelector("button");
 
+let currentColor = "black";
+
 function makeGrid(boxNumbers=16) {
   for (let i = 0; i < (boxNumbers**2); i++) {
     const grid = document.createElement("div");
@@ -18,7 +20,11 @@ function makeGrid(boxNumbers=16) {
 
   box.forEach((item) => {
     item.addEventListener("mouseenter", () => {
-      item.style.backgroundColor = "black";
+      if (currentColor === "random") {
+        item.style.backgroundColor = randomColor();
+      } else {
+        item.style.backgroundColor = currentColor;
+      }
     });
   });
 }
@@ -60,4 +66,24 @@ clearBtn.addEventListener("click", () => {
     item.parentNode.removeChild(item);
   });
   makeGrid(gridLength);
+});
+
+// Rainbow button.
+const rnbBtn = document.querySelector("#rainbow");
+rnbBtn.addEventListener("click", () => {
+  currentColor = "random";
+});
+
+function randomColor() {
+  let rando1 = Math.floor(Math.random() * 256);
+  let rando2 = Math.floor(Math.random() * 256);
+  let rando3 = Math.floor(Math.random() * 256);
+  let randoRGB = `rgb(${rando1}, ${rando2}, ${rando3})`
+  return randoRGB;
+}
+
+// Solid button.
+const solidBtn = document.querySelector("#solid");
+solidBtn.addEventListener("click", () => {
+  currentColor = "black";
 });
