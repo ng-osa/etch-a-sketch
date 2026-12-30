@@ -1,3 +1,4 @@
+// Set the size of the grid
 let padSize = 600;
 const container = document.querySelector(".container");
 container.setAttribute("style", `width: ${padSize}px; height: ${padSize}px`);
@@ -6,11 +7,10 @@ const gridBtn = document.querySelector("button");
 
 const mode = document.querySelector("#mode");
 
+const gridSize = document.querySelector("#gridSize");
+
+// Behavior
 let isMouseDown = false;
-let drawMode = "clickAndHold";
-
-let currentColor = "black";
-
 document.addEventListener("mouseup", () => {
   isMouseDown = false;
 });
@@ -18,6 +18,10 @@ document.addEventListener("mouseup", () => {
 document.addEventListener("dragstart", (event) => {
   event.preventDefault();
 });
+
+let drawMode = "clickAndHold";
+
+let currentColor = "black";
 
 function makeGrid(boxNumbers=16) {
   container.replaceChildren();
@@ -114,6 +118,7 @@ gridBtn.addEventListener("click", () => {
       item.parentNode.removeChild(item);
     });
     makeGrid(newGridNum);
+    gridSize.textContent = `${newGridNum} x ${newGridNum}`
   }
 });
 

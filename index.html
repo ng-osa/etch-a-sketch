@@ -13,7 +13,8 @@
 
   <div class="draw-container">
     <div class="buttons">
-      <input type="color" id="colorPicker">
+      <label for="colorPicker">Pick color:
+        <input type="color" id="colorPicker"></label>
       <button id="edit">Edit grid</button>
       <button id="solid">Solid</button>
       <button id="rainbow">Rainbow</button>
@@ -23,9 +24,15 @@
       <button id="clear">Clear</button>
 
       <p>Mode: <span id="mode">Solid</span></p>
+      <p>Grid size: <span id="gridSize">16 x 16</span></p>
     </div>  
 
     <div class="container"></div>
+  </div>
+
+  <div class="footer">
+    <div class="footer-text">Built by
+      <a href="https://github.com/ng-osa" target="_blank">ng-osa</a></div>
   </div>
 </body>
 </html>
