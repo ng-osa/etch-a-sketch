@@ -48,3 +48,16 @@ gridBtn.addEventListener("click", () => {
     makeGrid(newGridNum);
   }
 });
+
+// Clear the current grid.
+const clearBtn = document.querySelector("#clear");
+clearBtn.addEventListener("click", () => {
+  const box = document.querySelectorAll(".box");
+
+  let gridLength = Math.sqrt(box.length);
+
+  box.forEach((item) => {
+    item.parentNode.removeChild(item);
+  });
+  makeGrid(gridLength);
+});

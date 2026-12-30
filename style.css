@@ -5,7 +5,10 @@ body {
 }
 
 button {
+  box-sizing: content-box;
   margin: 10px;
+  width: 85px;
+  height: 18px;
 }
 
 .container {
@@ -25,4 +28,16 @@ button {
   align-items: center;
   border: solid rgb(195, 195, 195) 1px;
   margin: 0px;
+}
+
+.draw-container {
+  display: flex;
+  flex-direction: row;
+  gap: 150px;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
