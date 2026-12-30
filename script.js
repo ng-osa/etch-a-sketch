@@ -60,9 +60,12 @@ function draw(item) {
     } else if (currentColor === "random") {
       item.style.opacity = "1";
       item.style.backgroundColor = randomColor();
-    } else if (currentColor === "eraser") {
+    } else if (currentColor === "eraser" && isMouseDown === true) {
+      item.style.removeProperty("background-color");
       item.style.opacity = "1";
-      item.style.backgroundColor = "white";
+      item.dataset.opacity = "0";
+    } else if (currentColor === "eraser" && isMouseDown === false) {
+      return
     } else {
       item.style.opacity = "1";
       item.style.backgroundColor = currentColor;
@@ -80,8 +83,9 @@ function draw(item) {
       item.style.opacity = "1";
       item.style.backgroundColor = randomColor();
     } else if (currentColor === "eraser") {
+      item.style.removeProperty("background-color");
       item.style.opacity = "1";
-      item.style.backgroundColor = "white";
+      item.dataset.opacity = "0";
     } else {
       item.style.opacity = "1";
       item.style.backgroundColor = currentColor;
